@@ -4,7 +4,7 @@ build:
 cards:
   message: "Welcome to EazyBank cards related local APIs "
   contactDetails:
-    name: "warren buffett - Financer"
+    name: "Sachin Tendulkar - Financer"
     email: "{cipher}fe1030f09e0ee66f72919550e98e452db1f12258c6483dba18629c4e1afbe080eda9704031d4c65bc654ff30d0776426"
   onCallSupport:
     - (412) 419-3491
